@@ -7,7 +7,12 @@ The app follows the reported usage: one `MapView`, one `VisualNavigator`, the ro
 Workaround and proof
 --------------------
 
-**[WORKAROUND.md](WORKAROUND.md)** describes the workaround for HERE SDK 4.27.3 using only code from this app that was run, with the observed result of every scenario and how to check it yourself. The logs and screenshots of those runs are in [`results/4.27.3.0.320643/`](results/4.27.3.0.320643/).
+**[WORKAROUND.md](WORKAROUND.md)** is the main document. It has:
+
+- [Which part of the code is what](WORKAROUND.md#which-part-of-the-code-is-what): which methods in `MainActivity.java` are the workaround, detection and recovery for use in an app, and which are test-only.
+- [What was tested](WORKAROUND.md#what-was-tested): every scenario, the script case and code that runs it, and the result on HERE SDK 4.27.3.
+- [The workaround code](WORKAROUND.md#the-workaround-code): the tested code, copied unchanged with line numbers.
+- [How to test](WORKAROUND.md#how-to-test): the commands, the expected results and how to check by hand.
 
 In short, verified with HERE SDK 4.27.3.0.320643:
 
@@ -50,7 +55,7 @@ The status line at the top shows the navigator number, `isRendering()`, whether 
 
 Intent extras (used by the run script): `rebind_strategy` (`customer`|`safe`), `bg_rebinds` (default 2), `bg_mode` (`rebind`|`scene`|`stop`), `auto_recover` (boolean), and `demo_action` (`recover`|`rebind`|`scene`|`check`|`set_route`|`customer_reset`, delivered to the running app).
 
-All app logs use the tag `PRAJJAVAL`, for example `adb logcat -s PRAJJAVAL`. The SDK logs `Saving original normalized principal point` (tag `hsdk-visual-navigator`, INFO) when the navigator is attached and `Restoring normalized principal point` when it is detached. In the stuck state, the first one is missing after returning to foreground.
+All app logs use the tag `VNRebindExample`, for example `adb logcat -s VNRebindExample`. The SDK logs `Saving original normalized principal point` (tag `hsdk-visual-navigator`, INFO) when the navigator is attached and `Restoring normalized principal point` when it is detached. In the stuck state, the first one is missing after returning to foreground.
 
 Build and run
 -------------

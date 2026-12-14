@@ -74,22 +74,39 @@ import java.util.Locale;
  *       arrow, and {@code isRendering()} stays false.</li>
  *   <li>Detection: our own MapViewLifecycleListener; shortly after the MapView is attached,
  *       {@code isRendering()} must be true.</li>
- *   <li>Avoidance ("safe" strategy, the workaround for HERE SDK 4.27.3 and earlier): while the
- *       MapView is detached, rebinds are deferred until it is attached again. The app starts with
- *       the "customer" strategy so that it reproduces the problem.</li>
- *   <li>Recovery: create a new VisualNavigator, configure it like the old one, set the route,
- *       start rendering and connect it to the location source.</li>
+ *   <li>Avoidance ("safe" strategy): while the MapView is detached, rebinds are deferred until it
+ *       is attached again.</li>
+ *   <li>Recovery: create a new VisualNavigator, set the route and start rendering.</li>
  * </ul>
  *
- * <p>The README ("Workaround for HERE SDK 4.27.3 and earlier") explains the workaround with a
- * minimal code snippet that is independent of the demo code in this class.
+ * <p>Code map: which part is the workaround and which part only tests (see WORKAROUND.md):
+ * <ul>
+ *   <li>Workaround, for use in an app: {@code mapViewLifecycleListener} (tracks whether the
+ *       MapView is attached), {@code requestRebind()} (defers a rebind while detached),
+ *       {@code onMapViewAttachedPosted()} (does the deferred rebind after attach),
+ *       {@code rebindNow()} (stopRendering() + startRendering()).</li>
+ *   <li>Detection, for use in an app: {@code checkRendering()}.</li>
+ *   <li>Recovery, for use in an app: {@code recoverWithNewVisualNavigator()},
+ *       {@code createVisualNavigator()}.</li>
+ *   <li>Test only, reproduces the problem: {@code onStop()} schedules the rebinds while in
+ *       background; the CUSTOMER strategy rebinds without deferring.</li>
+ *   <li>Test only, checks what does not help: {@code setRouteAgain()} (set the route again),
+ *       {@code customerReset()} (stop, clear route, set route, start), {@code stopRenderingOnly()}
+ *       (only stopRendering() while in background), {@code reloadSceneAndRebind()} (rebind in a
+ *       loadScene() callback).</li>
+ *   <li>Test only, tooling: {@code onNewIntent()} (actions sent by heresup_101742_run.sh), the
+ *       buttons and the status line.</li>
+ * </ul>
+ *
+ * <p>The tests are app-level tests on an emulator or device, not unit tests:
+ * heresup_101742_run.sh installs this app, drives it over adb and reads its log.
  *
  * <p>All demo logs use the tag {@value #TAG}. The run script heresup_101742_run.sh drives the
  * scenarios with the intent extras below.
  */
 public class MainActivity extends AppCompatActivity {
 
-    static final String TAG = "PRAJJAVAL";
+    static final String TAG = "VNRebindExample";
 
     // Optional intent extras, read in onCreate().
     /** "customer" (default): always rebind. "safe": defer rebinds while the MapView is detached. */
