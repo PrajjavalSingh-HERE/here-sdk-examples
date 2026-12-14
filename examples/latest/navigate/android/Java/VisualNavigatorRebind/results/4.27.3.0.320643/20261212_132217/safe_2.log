@@ -1,0 +1,28 @@
+12-12 13:23:03.272 I hsdk-SDKLibraryLoader: HERESDK Version 4.27.3.0.320643-release
+12-12 13:23:03.273 I PRAJJAVAL: [CONFIG] strategy=SAFE bg_rebinds=2 bg_mode=rebind auto_recover=false
+12-12 13:23:03.365 I PRAJJAVAL: [ACTIVITY] onStart
+12-12 13:23:03.366 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-12 13:23:03.493 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-12 13:23:04.187 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-12 13:23:04.187 I PRAJJAVAL: [NAV] VisualNavigator #1 created (initial): attached=true isRendering=true
+12-12 13:23:04.189 I PRAJJAVAL: [NAV] guidance started, route length 36516 m
+12-12 13:23:04.995 I PRAJJAVAL: [CHECK] after attach: OK, VisualNavigator #1 isRendering=true
+12-12 13:23:05.689 I PRAJJAVAL: [CHECK] after start: OK, VisualNavigator #1 isRendering=true
+12-12 13:23:09.466 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-12 13:23:10.561 I hsdk-visual-navigator: Restoring normalized principal point Anchor2D(0.5,0.5)
+12-12 13:23:10.563 I PRAJJAVAL: [LIFECYCLE] MapView detached from its render target
+12-12 13:23:10.577 I PRAJJAVAL: [ACTIVITY] onStop
+12-12 13:23:11.579 I PRAJJAVAL: [REPRO] background 1/2: attached=false
+12-12 13:23:11.579 I PRAJJAVAL: [REBIND] deferred until the MapView is attached (background 1/2)
+12-12 13:23:12.213 D PRAJJAVAL: [GUIDANCE] Now turn right.
+12-12 13:23:12.578 I PRAJJAVAL: [REPRO] background 2/2: attached=false
+12-12 13:23:12.578 I PRAJJAVAL: [REBIND] deferred until the MapView is attached (background 2/2)
+12-12 13:23:15.547 I PRAJJAVAL: [ACTIVITY] onStart
+12-12 13:23:15.553 I PRAJJAVAL: [INTENT] onNewIntent action=null
+12-12 13:23:15.553 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-12 13:23:15.631 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-12 13:23:15.632 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-12 13:23:15.634 I hsdk-visual-navigator: Restoring normalized principal point Anchor2D(0.5,0.5)
+12-12 13:23:15.644 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-12 13:23:15.645 I PRAJJAVAL: [REBIND] #1 stop+start (deferred until attach): attached=true isRendering before=true after=true
+12-12 13:23:17.149 I PRAJJAVAL: [CHECK] after attach: OK, VisualNavigator #1 isRendering=true

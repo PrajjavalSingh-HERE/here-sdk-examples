@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VN Rebind Example</string>
+    <string name="rebind">Rebind</string>
+    <string name="scene_rebind">Scene + rebind</string>
+    <string name="recover">New VisualNavigator</string>
+</resources>

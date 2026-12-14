@@ -1,0 +1,23 @@
+12-14 13:00:26.173 I hsdk-SDKLibraryLoader: HERESDK Version 4.27.3.0.320643-release
+12-14 13:00:26.174 I PRAJJAVAL: [CONFIG] strategy=CUSTOMER bg_rebinds=1 bg_mode=stop auto_recover=false
+12-14 13:00:26.329 I PRAJJAVAL: [ACTIVITY] onStart
+12-14 13:00:26.335 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:26.738 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-14 13:00:27.415 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-14 13:00:27.416 I PRAJJAVAL: [NAV] VisualNavigator #1 created (initial): attached=true isRendering=true
+12-14 13:00:27.419 I PRAJJAVAL: [NAV] guidance started, route length 31189 m
+12-14 13:00:28.263 I PRAJJAVAL: [CHECK] after attach: OK, VisualNavigator #1 isRendering=true
+12-14 13:00:28.920 I PRAJJAVAL: [CHECK] after start: OK, VisualNavigator #1 isRendering=true
+12-14 13:00:33.198 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 13:00:34.351 I hsdk-visual-navigator: Restoring normalized principal point Anchor2D(0.5,0.5)
+12-14 13:00:34.353 I PRAJJAVAL: [LIFECYCLE] MapView detached from its render target
+12-14 13:00:34.371 I PRAJJAVAL: [ACTIVITY] onStop
+12-14 13:00:35.372 I PRAJJAVAL: [REPRO] background 1/1: attached=false
+12-14 13:00:35.372 I PRAJJAVAL: [STOP] stopRendering() only (background 1/1): attached=false isRendering after=false
+12-14 13:00:35.438 D PRAJJAVAL: [GUIDANCE] Now turn right.
+12-14 13:00:38.233 I PRAJJAVAL: [ACTIVITY] onStart
+12-14 13:00:38.234 I PRAJJAVAL: [INTENT] onNewIntent action=null
+12-14 13:00:38.234 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:38.280 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-14 13:00:38.280 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-14 13:00:39.780 I PRAJJAVAL: [CHECK] after attach: UNEXPECTED, VisualNavigator #1 renders although the app called stopRendering()

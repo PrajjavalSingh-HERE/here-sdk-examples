@@ -1,0 +1,57 @@
+12-14 12:59:40.517 I hsdk-SDKLibraryLoader: HERESDK Version 4.27.3.0.320643-release
+12-14 12:59:40.518 I PRAJJAVAL: [CONFIG] strategy=CUSTOMER bg_rebinds=2 bg_mode=rebind auto_recover=false
+12-14 12:59:40.636 I PRAJJAVAL: [ACTIVITY] onStart
+12-14 12:59:40.637 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 12:59:40.794 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-14 12:59:41.671 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-14 12:59:41.671 I PRAJJAVAL: [NAV] VisualNavigator #1 created (initial): attached=true isRendering=true
+12-14 12:59:41.673 I PRAJJAVAL: [NAV] guidance started, route length 31189 m
+12-14 12:59:42.304 I PRAJJAVAL: [CHECK] after attach: OK, VisualNavigator #1 isRendering=true
+12-14 12:59:43.174 I PRAJJAVAL: [CHECK] after start: OK, VisualNavigator #1 isRendering=true
+12-14 12:59:47.163 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 12:59:48.261 I hsdk-visual-navigator: Restoring normalized principal point Anchor2D(0.5,0.5)
+12-14 12:59:48.262 I PRAJJAVAL: [LIFECYCLE] MapView detached from its render target
+12-14 12:59:48.275 I PRAJJAVAL: [ACTIVITY] onStop
+12-14 12:59:49.277 I PRAJJAVAL: [REPRO] background 1/2: attached=false
+12-14 12:59:49.280 I PRAJJAVAL: [REBIND] #1 stop+start (background 1/2): attached=false isRendering before=false after=false
+12-14 12:59:49.711 D PRAJJAVAL: [GUIDANCE] Now turn right.
+12-14 12:59:50.277 I PRAJJAVAL: [REPRO] background 2/2: attached=false
+12-14 12:59:50.278 I PRAJJAVAL: [REBIND] #2 stop+start (background 2/2): attached=false isRendering before=false after=false
+12-14 12:59:53.220 I PRAJJAVAL: [ACTIVITY] onStart
+12-14 12:59:53.220 I PRAJJAVAL: [INTENT] onNewIntent action=null
+12-14 12:59:53.221 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 12:59:53.335 I PRAJJAVAL: [LIFECYCLE] MapView attached to its render target
+12-14 12:59:54.836 I PRAJJAVAL: [CHECK] after attach: STUCK, MapView attached but VisualNavigator #1 isRendering=false (no route, no maneuver arrows)
+12-14 12:59:56.649 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 12:59:56.649 I PRAJJAVAL: [INTENT] onNewIntent action=rebind
+12-14 12:59:56.650 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 12:59:56.652 I PRAJJAVAL: [REBIND] #3 stop+start (intent): attached=true isRendering before=false after=false
+12-14 12:59:57.733 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 12:59:57.734 I PRAJJAVAL: [INTENT] onNewIntent action=check
+12-14 12:59:57.734 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 12:59:57.735 I PRAJJAVAL: [CHECK] on request: STUCK, MapView attached but VisualNavigator #1 isRendering=false (no route, no maneuver arrows)
+12-14 12:59:58.013 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 12:59:58.013 I PRAJJAVAL: [INTENT] onNewIntent action=set_route
+12-14 12:59:58.013 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 12:59:58.015 I PRAJJAVAL: [SETROUTE] setRoute(null) + setRoute(route) (intent): attached=true isRendering after=false
+12-14 13:00:00.266 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 13:00:00.268 I PRAJJAVAL: [INTENT] onNewIntent action=check
+12-14 13:00:00.269 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:00.270 I PRAJJAVAL: [CHECK] on request: STUCK, MapView attached but VisualNavigator #1 isRendering=false (no route, no maneuver arrows)
+12-14 13:00:00.573 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 13:00:00.573 I PRAJJAVAL: [INTENT] onNewIntent action=customer_reset
+12-14 13:00:00.573 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:00.576 I PRAJJAVAL: [RESET] stop + setRoute(null) + setRoute(route) + start (intent): attached=true isRendering after=false
+12-14 13:00:01.735 D PRAJJAVAL: [GUIDANCE] After 250 meters make a U-turn.
+12-14 13:00:02.635 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 13:00:02.635 I PRAJJAVAL: [INTENT] onNewIntent action=check
+12-14 13:00:02.635 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:02.635 I PRAJJAVAL: [CHECK] on request: STUCK, MapView attached but VisualNavigator #1 isRendering=false (no route, no maneuver arrows)
+12-14 13:00:02.891 I PRAJJAVAL: [LIFECYCLE] MapView paused
+12-14 13:00:02.891 I PRAJJAVAL: [INTENT] onNewIntent action=recover
+12-14 13:00:02.891 I PRAJJAVAL: [LIFECYCLE] MapView resumed
+12-14 13:00:02.897 I hsdk-visual-navigator: Saving original normalized principal point Anchor2D(0.5,0.5)
+12-14 13:00:02.897 I PRAJJAVAL: [NAV] VisualNavigator #2 created (recovery, intent): attached=true isRendering=true
+12-14 13:00:02.897 I PRAJJAVAL: [RECOVER] replaced VisualNavigator #1 with #2 (intent)
+12-14 13:00:04.400 I PRAJJAVAL: [CHECK] after recovery: OK, VisualNavigator #2 isRendering=true
+12-14 13:00:04.737 D PRAJJAVAL: [GUIDANCE] After 200 meters make a U-turn.

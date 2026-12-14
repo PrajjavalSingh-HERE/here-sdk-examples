@@ -1,0 +1,2 @@
+sdk=unfixed aar=heresdk-navigate-4.27.3.0.320643.release.aar
+customer_2      start=OK    expect=STUCK got=STUCK   rebind=STUCK set_route=STUCK reset=STUCK recovered=OK    bg_rebinds_detached=2/2 vn_attach=2 vn_detach=1 pass=YES
